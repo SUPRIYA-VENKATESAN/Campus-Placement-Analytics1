@@ -1,3 +1,8 @@
+
+## 🚀 Live Demo
+
+[Click here to view the Campus Placement & Career Analytics Dashboard](https://campus-placement-analytics1-ifpar5tjvanl9rqvnmumsb.streamlit.app/)
+
 # Campus Placement & Career Analytics System
 
 An interactive, machine-learning-based dashboard designed to analyze campus placement data, explore student career trends, and predict placement outcomes.
