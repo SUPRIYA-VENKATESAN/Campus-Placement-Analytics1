@@ -29,7 +29,7 @@ The Campus Placement & Career Analytics System combines Python, Machine Learning
 ## Project Structure
 
 ```text
-Campus-Placement-Analytics/
+Campus-Placement-Analytics1/
 │
 ├── data/
 │   └── placement.csv
@@ -56,13 +56,13 @@ Campus-Placement-Analytics/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/SUPRIYA-VENKATESAN/Campus-Placement-Analytics1.git
 ```
 
 ### 2. Navigate to the project folder
 
 ```bash
-cd Campus-Placement-Analytics
+cd Campus-Placement-Analytics1
 ```
 
 ### 3. Install dependencies
@@ -89,7 +89,7 @@ SQLite is used to store and manage placement-related data.
 
 ## Author
 
-Supriya V
+**Supriya V**
 
 Artificial Intelligence and Data Science
 
